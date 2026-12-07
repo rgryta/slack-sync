@@ -10,7 +10,7 @@
 # ships 2.41, so there is margin either way.
 #
 # The latest stable Rust, matching the manifest's rust-version. Bump both together.
-FROM rust:1.100-slim-trixie@sha256:6f14b2b4b278ec0d50aa1d69541c304ce0f95e0f6268487aa9924af1c2e9aebe AS rust
+FROM rust:1.100-slim-trixie@sha256:391b75c3f92c9be38199a8c5b93a4e05394f1b33e288aac99f327706f918a578 AS rust
 WORKDIR /build
 # No dependency pre-build stage. The usual trick needs stub sources for every workspace
 # member, kept in step with the members by hand, to save about two minutes on an image
